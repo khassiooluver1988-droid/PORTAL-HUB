@@ -222,3 +222,16 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [ ] Conferência em dispositivo móvel físico.
 
 **Observação:** publicação por HTML e GitHub Pages; não altera o banco de dados Supabase.
+
+
+## HUB-023 — ordenação cronológica dos destaques
+**Código:** ATU-ORDEM/HUB-23122026-2322-023.
+**Data:** 23/12/2026, 23:22 (Brasília).
+**Motivo:** manter a notícia de publicação mais recente como destaque principal, seguida pelas próximas quatro; deslocar o destaque histórico de 10/11 para o acervo, preservando a matéria.
+
+- [x] Regra existente de ordenação decrescente por data mantida para a Notícia do Dia, chamadas secundárias e Últimas Notícias.
+- [x] Destaque histórico transferido para depois de Outras Notícias, sem excluir conteúdo.
+- [x] Proteção contra posicionamento antigo em cache aplicada no HTML.
+- [x] Implantação GitHub Pages 51490991503 concluída com sucesso.
+- [x] Home pública verificada: notícia de Esperantina no destaque principal, outras quatro novas na sequência e notícia antiga abaixo.
+**Status:** concluído e verificado em navegador.
