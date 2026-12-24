@@ -217,6 +217,8 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Cinco registros adicionais na home, nas buscas e nas editorias, abrangendo Cidades, Segurança, Educação e Esportes.
 - [x] Páginas internas com crédito Redação HUB NOTÍCIA, fonte consultada Conecta Piauí e imagens ilustrativas identificadas.
 - [x] Sintaxe JavaScript e quantidade de registros validadas antes da implantação.
-- [ ] Confirmação de implantação GitHub Pages e inspeção pública após a publicação.
+- [x] Implantação GitHub Pages nº 51490412316 concluída com sucesso.
+- [x] Página pública conferida: cinco imagens carregadas na home, cinco matérias abertas pelas respectivas chamadas, negritos e créditos presentes.
+- [ ] Conferência em dispositivo móvel físico.
 
 **Observação:** publicação por HTML e GitHub Pages; não altera o banco de dados Supabase.
