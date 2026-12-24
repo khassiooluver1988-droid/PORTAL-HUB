@@ -248,3 +248,15 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Publicação GitHub Pages nº 51491459732 confirmada.
 - [x] Home pública verificada: banner carregado, vídeo pronto para reprodução (1920 × 1080, 30,63 s), cinco notícias preservadas no topo. A reprodução sonora não foi acionada.
 **Status:** concluído.
+
+
+## HUB-025 — três matérias do Governo do Piauí e carrossel institucional
+**Código:** PUB-GOV-CAR/HUB-23122026-2332-025.
+**Data:** 23/12/2026, 23:32 (Brasília).
+**Motivo:** incorporar notícias atualizadas de fonte oficial e as duas campanhas enviadas, junto com o Natal, sem alterar o Fort Notícia.
+
+- [x] Três novas sínteses, com fonte oficial atribuída, títulos próprios, negritos, imagens ilustrativas geradas por IA e páginas internas.
+- [x] Novas matérias no topo por data de publicação; as 46 anteriores e quatro enquetes preservadas.
+- [x] Carrossel institucional de três banners: Natal de Sonho e Luz; Matrículas Seduc 2027; Ei, Mermã, Não Se Cale. Alternância automática de 10 segundos, com navegação e pausa manuais. Imagens originais enviadas preservadas sem recorte.
+- [x] Vídeo natalino mantido abaixo dos destaques.
+- [ ] Implantação e validação pública.
