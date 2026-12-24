@@ -235,3 +235,16 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Implantação GitHub Pages 51490991503 concluída com sucesso.
 - [x] Home pública verificada: notícia de Esperantina no destaque principal, outras quatro novas na sequência e notícia antiga abaixo.
 **Status:** concluído e verificado em navegador.
+
+
+## HUB-024 — campanha Natal de Sonho e Luz
+**Código:** ATU-NATAL/HUB-23122026-2326-024.
+**Data:** 23/12/2026, 23:26 (Brasília).
+**Motivo:** reutilizar o GIF natalino e o vídeo fornecido pelo responsável, no HUB NOTÍCIA, mantendo o Fort Notícia inalterado.
+
+- [x] GIF de 728 × 90 inserido no espaço institucional acima da Notícia do Dia.
+- [x] Vídeo posicionado logo após os cinco novos destaques; controles, sem reprodução automática, proporção responsiva.
+- [x] Arquivos existentes referenciados pelos endereços de mídia do Fort Notícia, sem duplicar ou alterar os originais.
+- [x] Publicação GitHub Pages nº 51491459732 confirmada.
+- [x] Home pública verificada: banner carregado, vídeo pronto para reprodução (1920 × 1080, 30,63 s), cinco notícias preservadas no topo. A reprodução sonora não foi acionada.
+**Status:** concluído.
