@@ -259,4 +259,6 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Novas matérias no topo por data de publicação; as 46 anteriores e quatro enquetes preservadas.
 - [x] Carrossel institucional de três banners: Natal de Sonho e Luz; Matrículas Seduc 2027; Ei, Mermã, Não Se Cale. Alternância automática de 10 segundos, com navegação e pausa manuais. Imagens originais enviadas preservadas sem recorte.
 - [x] Vídeo natalino mantido abaixo dos destaques.
-- [ ] Implantação e validação pública.
+- [x] Implantação e validação pública confirmadas (GitHub Pages 51492664621).
+- [x] As três capas carregaram, páginas internas abriram, fontes oficiais e negritos conferidos. As três campanhas carregaram, avanço manual testado e rotação real medida em 9,994 segundos. Carrossel corrigido por commit be8c8765. Vídeo mantido.
+**Status:** concluído e validado no portal público.
