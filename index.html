@@ -329,6 +329,10 @@
  $$('[data-service]').forEach(b=>b.onclick=()=>{const service=b.dataset.service;if(service==='empregos'){document.querySelector('#editoria-emprego').scrollIntoView({behavior:'smooth'});return}if(service==='treinamentos'){openPost(posts.find(p=>p.id==='hub-21'));return}if(service==='orientacoes'){openCategory('Educação');return}modal('Concursos Públicos','Consulte as publicações e editais oficiais antes de se inscrever. Esta seleção inicial ainda não inclui um concurso verificado com inscrições vigentes.');$('#modal-source').innerHTML='<a class="outline-btn" href="https://conectapiaui.com.br/emprego/" target="_blank" rel="noopener noreferrer">Consultar oportunidades na fonte original ↗</a>'});
  async function weather(){try{const r=await fetch('https://api.open-meteo.com/v1/forecast?latitude=-5.0892&longitude=-42.8016&current=temperature_2m,apparent_temperature&timezone=America%2FSao_Paulo',{signal:AbortSignal.timeout(6000)});if(!r.ok)throw Error('clima');const d=await r.json();if(!Number.isFinite(d.current?.temperature_2m))throw Error('clima');$('#weather-current').textContent=Math.round(d.current.temperature_2m)+'°';$('#weather-description').textContent='Teresina · Open-Meteo';$('#weather-feels').textContent='Sensação: '+Math.round(d.current.apparent_temperature)+'°'}catch{$('#weather-feels').textContent='Temperatura indisponível'}}
  renderHero();renderPolitica();renderEditorial();renderCities();renderMore();weather();
+ // HUB-023: o destaque histórico não pode ocupar o topo, mesmo com script em cache.
+ const relocateHistoricalFeature=()=>{const feature=$('#hub-feature-20261110-moraes'),after=$('#outras-noticias')||$('#editorial-sections');if(feature&&after&&feature.previousElementSibling!==after){feature.setAttribute('aria-label','Acervo editorial — Política');after.insertAdjacentElement('afterend',feature);}};
+ document.addEventListener('DOMContentLoaded',relocateHistoricalFeature,{once:true});
+ window.addEventListener('load',relocateHistoricalFeature,{once:true});
 })();
 </script>
 </body>
