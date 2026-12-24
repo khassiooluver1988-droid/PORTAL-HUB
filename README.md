@@ -200,3 +200,23 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Renovar cache do script do cabeçalho para v=019.
 - [x] Confirmar deploy nº 42925600169 (concluído com sucesso).
 - [ ] Verificação visual em dispositivos desktop e mobile.
+
+
+## HUB-022 — cinco matérias de 23/12/2026
+**Código:** PUB-RED/HUB-23122026-2319-022.
+**Data:** 23/12/2026, 23:19 (Brasília).
+**Motivo:** publicar cinco novas sínteses editoriais do HUB NOTÍCIA, com fontes transparentes, destaques em negrito, imagens ilustrativas próprias geradas por IA e páginas internas.
+
+- Cidades: Fim de ano em Esperantina: saiba quando a prefeitura volta a atender
+- Segurança: Vai pegar a estrada? PRF reforça fiscalização durante o Natal
+- Educação: 31 alunos do Piauí vivenciam ensino e inovação nos Estados Unidos
+- Esportes: Atlético Piauiense faz cinco gols em teste de preparação para 2027
+- Cidades: UFPI prepara voluntários para levar ações comunitárias a Demerval Lobão
+
+- [x] Preservadas as 41 notícias anteriores na base estática e as quatro enquetes.
+- [x] Cinco registros adicionais na home, nas buscas e nas editorias, abrangendo Cidades, Segurança, Educação e Esportes.
+- [x] Páginas internas com crédito Redação HUB NOTÍCIA, fonte consultada Conecta Piauí e imagens ilustrativas identificadas.
+- [x] Sintaxe JavaScript e quantidade de registros validadas antes da implantação.
+- [ ] Confirmação de implantação GitHub Pages e inspeção pública após a publicação.
+
+**Observação:** publicação por HTML e GitHub Pages; não altera o banco de dados Supabase.
