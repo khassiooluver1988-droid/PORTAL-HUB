@@ -280,3 +280,12 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Três textos próprios com links para as fontes e dados em negrito.
 - [x] Três ilustrações geradas por IA identificadas nas matérias.
 - [x] Acervo de 49 matérias, quatro enquetes e cabeçalho preservados.
+
+## HUB-028 — resultados das loterias
+**Código:** LOT/HUB-28122026-2128-028.
+**Data:** 28/12/2026, 21:28 (Brasília).
+**Motivo:** exibir quatro modalidades simultaneamente, com as dezenas em bolinhas, no painel de loterias.
+
+- [x] Lotofácil 3865, Quina 7197 e Lotomania 3016 de 28/12/2026.
+- [x] Mega-Sena 3099 de 15/12/2026, identificada pela data do último sorteio.
+- [x] Edição estática com links das fontes nos concursos e acesso à Caixa.
