@@ -299,3 +299,11 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Cartões com data, hora, cargo, quantidade, área e cidade, em quatro colunas no desktop e uma no celular.
 - [x] Links individuais para o site de origem e acesso pelo menu Emprego.
 - [x] Notícias anteriores preservadas no acervo. Disponibilidade sujeita ao anunciante.
+
+## HUB-031 — Concursos Públicos
+**Código:** CONC-HUB-20261228-2152-031
+**Data:** 28/12/2026, 21:52 (Brasília).
+**Motivo:** facilitar o acesso às vagas e aos prazos de concursos.
+- [x] Referência ao Portal O Concurseiro no cartão de Concursos Públicos.
+- [x] Botão laranja com [link direto para os concursos](https://khassiooluver1988-droid.github.io/26-12-2026-PORTAL-O-CONCURSEIRO-/#concursos) em nova aba.
+- [x] Oito anúncios do Themos Vagas preservados.
