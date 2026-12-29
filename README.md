@@ -307,3 +307,11 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Referência ao Portal O Concurseiro no cartão de Concursos Públicos.
 - [x] Botão laranja com [link direto para os concursos](https://khassiooluver1988-droid.github.io/26-12-2026-PORTAL-O-CONCURSEIRO-/#concursos) em nova aba.
 - [x] Oito anúncios do Themos Vagas preservados.
+
+## HUB-032 — Arte do Portal O Concurseiro
+**Código:** ARTE-HUB-20261228-2158-032
+**Data:** 28/12/2026, 21:58 (Brasília).
+**Motivo:** destacar o acesso aos concursos na seção Oportunidades e Conhecimento.
+- [x] Logo original e foto ilustrativa gerada por IA.
+- [x] Chamada “Qual é o seu próximo concurso?” e botão nas cores da marca.
+- [x] Link para os concursos em toda a arte.
