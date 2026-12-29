@@ -262,3 +262,12 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Implantação e validação pública confirmadas (GitHub Pages 51492664621).
 - [x] As três capas carregaram, páginas internas abriram, fontes oficiais e negritos conferidos. As três campanhas carregaram, avanço manual testado e rotação real medida em 9,994 segundos. Carrossel corrigido por commit be8c8765. Vídeo mantido.
 **Status:** concluído e validado no portal público.
+
+## HUB-026 — textura azul no cabeçalho
+**Código:** VIS-TOPO/HUB-28122026-2114-026.
+**Data:** 28/12/2026, 21:14 (Brasília).
+**Motivo:** substituir o fundo anterior pela textura enviada em tom azul.
+
+- [x] Textura incorporada ao CSS, centralizada e sem distorção.
+- [x] Logo transparente original, menu e notícias preservados.
+- [x] Conteúdo de index.html conferido na main após o commit 6b02842d.
