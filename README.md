@@ -289,3 +289,13 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Lotofácil 3865, Quina 7197 e Lotomania 3016 de 28/12/2026.
 - [x] Mega-Sena 3099 de 15/12/2026, identificada pela data do último sorteio.
 - [x] Edição estática com links das fontes nos concursos e acesso à Caixa.
+
+## HUB-029 — Emprego em Teresina
+**Código:** EMP/HUB-28122026-2134-029.
+**Data:** 28/12/2026, 21:34 (Brasília).
+**Motivo:** oferecer acesso direto aos anúncios de trabalho no Themos Vagas.
+
+- [x] Seleção manual de oito anúncios de 28/12, com 16 postos em Teresina.
+- [x] Cartões com data, hora, cargo, quantidade, área e cidade, em quatro colunas no desktop e uma no celular.
+- [x] Links individuais para o site de origem e acesso pelo menu Emprego.
+- [x] Notícias anteriores preservadas no acervo. Disponibilidade sujeita ao anunciante.
