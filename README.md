@@ -271,3 +271,12 @@ Referência histórica do planejamento: `HUB-MENU-20261108-01` (provisória, con
 - [x] Textura incorporada ao CSS, centralizada e sem distorção.
 - [x] Logo transparente original, menu e notícias preservados.
 - [x] Conteúdo de index.html conferido na main após o commit 6b02842d.
+
+## HUB-027 — Brasil, Piauí e Teresina
+**Código:** PUB-NOT/HUB-28122026-2122-027.
+**Data:** 28/12/2026, 21:22 (Brasília).
+**Motivo:** atualizar os destaques com informações de serviço, infraestrutura e economia.
+
+- [x] Três textos próprios com links para as fontes e dados em negrito.
+- [x] Três ilustrações geradas por IA identificadas nas matérias.
+- [x] Acervo de 49 matérias, quatro enquetes e cabeçalho preservados.
